@@ -1,0 +1,22 @@
+# Giuliano Scognamiglio
+
+> Software Engineer, AI based in Uruguay.
+
+I am a software engineer in Uruguay. I work on AI and agent systems at Abstracta, and spend a lot of my free time building small tools and prototypes to learn how things work.
+
+## Work
+- Tres Cruces Voice Kiosk (Aug 2026): Real-time voice kiosk in production at Uruguay's main bus terminal and shopping mall. Built with Eve and Gemini Live, handling around 200 conversations a day connected to live bus schedules, routes, and mall services.
+- [Reyes](https://reyesrefrigeracion.com.uy) (Oct 2026): Voice and chat dispatch agent for a local refrigeration company, built on Eve and GPT-Live. Customers book technicians in conversation, with live order updates and code guardrails on prices and arrival times.
+- [Desvelo](https://github.com/giulianoscocla/desvelo) (Nov 2026): Native Swift macOS menu bar app and CLI that keeps your Mac awake even with the lid closed, with a crash-safe sleep watcher and a JSON interface for scripts and agents.
+
+## Experience
+- Abstracta, Software Engineer, AI (Jan 2026 to now)
+- Abstracta, QA Automation Engineer (Oct 2024 to Dec 2025)
+- TCS, Application Support Engineer (Apr 2022 to Jun 2024)
+
+## Contact
+- Calendar (30 min): https://calendar.app.google/hdpamHjkKdaxJopM6
+- Email: giuliano.scocla@gmail.com
+- X: https://x.com/giuliano_scocla
+- GitHub: https://github.com/giulianoscocla
+- LinkedIn: https://linkedin.com/in/giuliano-scocla

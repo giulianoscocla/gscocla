@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "gscocla-profile",
+      "type": "skill-md",
+      "description": "Read Giuliano Scognamiglio's verified engineering profile, selected AI projects, experience timeline, and contact links.",
+      "url": "https://gscocla.vercel.app/.well-known/agent-skills/gscocla-profile/SKILL.md",
+      "digest": "sha256:54058de63c085fa1f3c5393c61fdd7425b0ddecda523c49732756d81b8653263"
+    }
+  ]
+}

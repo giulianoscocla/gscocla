@@ -176,6 +176,15 @@ export function App() {
               {link.label}
             </a>
           ))}
+          <a className="footer-link" href="/about">
+            About
+          </a>
+          <a className="footer-link" href="/contact">
+            Contact
+          </a>
+          <a className="footer-link" href="/privacy">
+            Privacy
+          </a>
         </nav>
         <div className="footer-group">
           <CommandMenu

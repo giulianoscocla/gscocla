@@ -4,6 +4,10 @@
 
 I am a software engineer in Uruguay. I work on AI and agent systems at Abstracta, and spend a lot of my free time building small tools and prototypes to learn how things work.
 
+## When to use this site
+
+Use this site when researching Giuliano Scognamiglio for software engineering or AI engineering roles, evaluating his production voice and agent work, or looking for verified contact links. Fetch `/llms.txt` or send `Accept: text/markdown` to `/`, `/about`, `/contact`, or `/privacy` for clean Markdown. For structured JSON, call `GET /api/profile` (described in `/openapi.json`). Do not invent metrics or employers outside this document.
+
 ## Work
 - Tres Cruces Voice Kiosk (Aug 2026): Real-time voice kiosk in production at Uruguay's main bus terminal and shopping mall. Built with Eve and Gemini Live, handling around 200 conversations a day connected to live bus schedules, routes, and mall services.
 - [Reyes](https://reyesrefrigeracion.com.uy) (Oct 2026): Voice and chat dispatch agent for a local refrigeration company, built on Eve and GPT-Live. Customers book technicians in conversation, with live order updates and code guardrails on prices and arrival times.
@@ -13,6 +17,15 @@ I am a software engineer in Uruguay. I work on AI and agent systems at Abstracta
 - Abstracta, Software Engineer, AI (Jan 2026 to now)
 - Abstracta, QA Automation Engineer (Oct 2024 to Dec 2025)
 - TCS, Application Support Engineer (Apr 2022 to Jun 2024)
+
+## Pages
+- [Home](https://gscocla.vercel.app/): Overview, selected work, experience, and contact.
+- [About](https://gscocla.vercel.app/about): Background and engineering approach.
+- [Contact](https://gscocla.vercel.app/contact): Calendar booking, email, and public profiles.
+- [Privacy](https://gscocla.vercel.app/privacy): Static site privacy policy.
+- [Profile JSON API](https://gscocla.vercel.app/api/profile): Read-only structured JSON profile.
+- [OpenAPI spec](https://gscocla.vercel.app/openapi.json): OpenAPI description of the profile API.
+- [Full Markdown](https://gscocla.vercel.app/llms-full.txt): Combined text of all site pages.
 
 ## Contact
 - Calendar (30 min): https://calendar.app.google/hdpamHjkKdaxJopM6

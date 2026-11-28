@@ -1,0 +1,110 @@
+# Giuliano Scognamiglio
+
+> Software Engineer, AI based in Uruguay.
+
+I am a software engineer in Uruguay. I work on AI and agent systems at Abstracta, and spend a lot of my free time building small tools and prototypes to learn how things work.
+
+## When to use this site
+
+Use this site when researching Giuliano Scognamiglio for software engineering or AI engineering roles, evaluating his production voice and agent work, or looking for verified contact links. Fetch `/llms.txt` or send `Accept: text/markdown` to `/`, `/about`, `/contact`, or `/privacy` for clean Markdown. For structured JSON, call `GET /api/profile` (described in `/openapi.json`). Do not invent metrics or employers outside this document.
+
+## Work
+- Tres Cruces Voice Kiosk (Aug 2026): Real-time voice kiosk in production at Uruguay's main bus terminal and shopping mall. Built with Eve and Gemini Live, handling around 200 conversations a day connected to live bus schedules, routes, and mall services.
+- [Reyes](https://reyesrefrigeracion.com.uy) (Oct 2026): Voice and chat dispatch agent for a local refrigeration company, built on Eve and GPT-Live. Customers book technicians in conversation, with live order updates and code guardrails on prices and arrival times.
+- [Desvelo](https://github.com/giulianoscocla/desvelo) (Nov 2026): Native Swift macOS menu bar app and CLI that keeps your Mac awake even with the lid closed, with a crash-safe sleep watcher and a JSON interface for scripts and agents.
+
+## Experience
+- Abstracta, Software Engineer, AI (Jan 2026 to now)
+- Abstracta, QA Automation Engineer (Oct 2024 to Dec 2025)
+- TCS, Application Support Engineer (Apr 2022 to Jun 2024)
+
+## Pages
+- [Home](https://gscocla.vercel.app/): Overview, selected work, experience, and contact.
+- [About](https://gscocla.vercel.app/about): Background and engineering approach.
+- [Contact](https://gscocla.vercel.app/contact): Calendar booking, email, and public profiles.
+- [Privacy](https://gscocla.vercel.app/privacy): Static site privacy policy.
+- [Profile JSON API](https://gscocla.vercel.app/api/profile): Read-only structured JSON profile.
+- [OpenAPI spec](https://gscocla.vercel.app/openapi.json): OpenAPI description of the profile API.
+- [Full Markdown](https://gscocla.vercel.app/llms-full.txt): Combined text of all site pages.
+
+## Contact
+- Calendar (30 min): https://calendar.app.google/hdpamHjkKdaxJopM6
+- Email: giuliano.scocla@gmail.com
+- X: https://x.com/giuliano_scocla
+- GitHub: https://github.com/giulianoscocla
+- LinkedIn: https://linkedin.com/in/giuliano-scocla
+
+---
+
+# About
+
+> Background, engineering approach, and production AI work of Giuliano Scognamiglio, Software Engineer in Uruguay.
+
+## Background
+
+I am Giuliano Scognamiglio, a software engineer based in Canelones, Uruguay. I currently work as a Software Engineer focused on AI and agent systems at Abstracta, where I build real-time voice assistants, durable agent workflows, and architecture for engineering teams.
+
+Before moving full time into AI engineering, I worked in QA automation at Abstracta and in application support for a US bank at TCS. That path shaped how I build: I treat tracing, deterministic guardrails in code, and automated evaluation as part of the system design rather than something added after launch.
+
+## How I work
+
+I learn fastest by shipping small, real tools and testing ideas against actual constraints. Outside of work I build native macOS utilities in Swift, experiment with real-time voice and sensor inputs, and explore agent-friendly web interfaces using TypeScript, React, Eve, and @ui-sdk/react.
+
+Everything on this site is maintained from a single typed source file that generates both the HTML pages and the Markdown documents served to AI agents via /llms.txt and content negotiation.
+
+## Links
+- [Home](https://gscocla.vercel.app/)
+- [About](https://gscocla.vercel.app/about)
+- [Contact](https://gscocla.vercel.app/contact)
+- [Privacy](https://gscocla.vercel.app/privacy)
+- [llms.txt](https://gscocla.vercel.app/llms.txt)
+
+---
+
+# Contact
+
+> How to reach Giuliano Scognamiglio for engineering roles, AI systems consulting, or a 30-minute conversation.
+
+## Direct ways to reach me
+
+The fastest way to talk is to book a 30-minute slot on Google Calendar at https://calendar.app.google/hdpamHjkKdaxJopM6, or send an email directly to giuliano.scocla@gmail.com. I am based in Uruguay (UTC-3) and work comfortably with remote teams across the Americas and Europe in English or Spanish.
+
+I am always glad to talk about AI and agent engineering roles, production voice systems, evaluation harnesses, developer tools, or interesting technical problems.
+
+## Public profiles and machine-readable data
+
+You can follow my work on X at https://x.com/giuliano_scocla, read public code and tools on GitHub at https://github.com/giulianoscocla, or view my career timeline on LinkedIn at https://linkedin.com/in/giuliano-scocla.
+
+Automated agents and tools can read the full structured profile at https://gscocla.vercel.app/llms.txt or query the read-only JSON endpoint at https://gscocla.vercel.app/api/profile.
+
+## Links
+- [Home](https://gscocla.vercel.app/)
+- [About](https://gscocla.vercel.app/about)
+- [Contact](https://gscocla.vercel.app/contact)
+- [Privacy](https://gscocla.vercel.app/privacy)
+- [llms.txt](https://gscocla.vercel.app/llms.txt)
+
+---
+
+# Privacy
+
+> Privacy policy for Giuliano Scognamiglio's personal website at gscocla.vercel.app.
+
+## Data collection
+
+This personal website is a static informational site. It does not set tracking cookies, run advertising scripts, display third-party analytics trackers, or require user accounts to read any page or machine-readable endpoint.
+
+Fonts are self-hosted with the site bundle so your browser does not need to contact external font CDNs when loading pages.
+
+## External links and hosting
+
+Standard web server logs such as request timestamps, paths, and status codes are processed by Vercel to deliver pages reliably and prevent abuse. When you choose to follow external links to Google Calendar, GitHub, X, LinkedIn, or send an email, those services handle your data under their own privacy policies.
+
+If you have any questions about this site or want to get in touch regarding privacy, email giuliano.scocla@gmail.com.
+
+## Links
+- [Home](https://gscocla.vercel.app/)
+- [About](https://gscocla.vercel.app/about)
+- [Contact](https://gscocla.vercel.app/contact)
+- [Privacy](https://gscocla.vercel.app/privacy)
+- [llms.txt](https://gscocla.vercel.app/llms.txt)

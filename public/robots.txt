@@ -1,0 +1,15 @@
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: GPTBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: ClaudeBot
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+Allow: /
+
+User-Agent: *
+Allow: /
+
+Host: https://gscocla.vercel.app
+Sitemap: https://gscocla.vercel.app/sitemap.xml

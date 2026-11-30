@@ -38,18 +38,10 @@
       }
     },
     {
-      "src": "^/api/profile/?$",
-      "dest": "/profile.json",
-      "headers": {
-        "Content-Type": "application/json; charset=utf-8",
-        "Cache-Control": "public, max-age=300"
-      }
-    },
-    {
       "src": "^/(|about/?|contact/?|privacy/?)$",
       "headers": {
         "Vary": "Accept",
-        "Link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\", </.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\""
+        "Link": "</llms.txt>; rel=\"describedby\"; type=\"text/markdown\""
       },
       "continue": true
     },
@@ -59,13 +51,6 @@
         "Content-Type": "text/markdown; charset=utf-8",
         "Vary": "Accept",
         "Cache-Control": "public, max-age=0, must-revalidate"
-      },
-      "continue": true
-    },
-    {
-      "src": "^/\\.well-known/api-catalog$",
-      "headers": {
-        "Content-Type": "application/linkset+json; charset=utf-8"
       },
       "continue": true
     },

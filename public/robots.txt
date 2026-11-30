@@ -7,9 +7,11 @@ User-Agent: ClaudeBot
 User-Agent: PerplexityBot
 User-Agent: Perplexity-User
 Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 User-Agent: *
 Allow: /
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 Host: https://gscocla.vercel.app
 Sitemap: https://gscocla.vercel.app/sitemap.xml

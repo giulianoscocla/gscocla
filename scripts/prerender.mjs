@@ -3,7 +3,6 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { dirname, resolve } from "node:path"
 import { fileURLToPath, pathToFileURL } from "node:url"
 import {
-  BOOKING_URL,
   formatLlmsFullTxt,
   formatLlmsTxt,
   formatPageMarkdown,
@@ -128,23 +127,6 @@ for (const slug of ["about", "contact", "privacy"]) {
   writeBoth(`${slug}.md`, formatPageMarkdown(slug))
 }
 
-const profileJson = {
-  name: profile.name,
-  role: profile.role,
-  location: `${profile.city}, ${profile.location}`,
-  intro: profile.intro,
-  url: SITE_URL,
-  llmsTxt: `${SITE_URL}/llms.txt`,
-  contact: {
-    email: profile.email,
-    calendar30Min: BOOKING_URL,
-    links: profile.links,
-  },
-  work: profile.work,
-  experience: profile.experience,
-}
-writeBoth("profile.json", JSON.stringify(profileJson, null, 2) + "\n")
-
 const robotsTxt = [
   "User-Agent: OAI-SearchBot",
   "User-Agent: ChatGPT-User",
@@ -155,9 +137,11 @@ const robotsTxt = [
   "User-Agent: PerplexityBot",
   "User-Agent: Perplexity-User",
   "Allow: /",
+  "Content-Signal: ai-train=yes, search=yes, ai-input=yes",
   "",
   "User-Agent: *",
   "Allow: /",
+  "Content-Signal: ai-train=yes, search=yes, ai-input=yes",
   "",
   `Host: ${SITE_URL}`,
   `Sitemap: ${SITE_URL}/sitemap.xml`,
@@ -180,67 +164,6 @@ const sitemapXml = [
 ].join("\n")
 writeBoth("sitemap.xml", sitemapXml)
 
-const openApi = {
-  openapi: "3.1.0",
-  info: {
-    title: "Giuliano Scognamiglio Profile API",
-    version: "1.0.0",
-    description:
-      "Public read-only API returning structured profile, selected work, experience, and contact metadata for Giuliano Scognamiglio.",
-  },
-  servers: [{ url: SITE_URL }],
-  paths: {
-    "/api/profile": {
-      get: {
-        operationId: "getProfile",
-        summary: "Get Giuliano Scognamiglio's public engineering profile",
-        responses: {
-          "200": {
-            description: "Structured JSON profile",
-            content: {
-              "application/json": {
-                schema: {
-                  type: "object",
-                  properties: {
-                    name: { type: "string" },
-                    role: { type: "string" },
-                    location: { type: "string" },
-                    intro: { type: "string" },
-                    url: { type: "string", format: "uri" },
-                    llmsTxt: { type: "string", format: "uri" },
-                  },
-                },
-              },
-            },
-          },
-        },
-      },
-    },
-  },
-}
-writeBoth("openapi.json", JSON.stringify(openApi, null, 2) + "\n")
-
-const apiCatalog = {
-  linkset: [
-    {
-      anchor: `${SITE_URL}/api/profile`,
-      "service-desc": [
-        {
-          href: `${SITE_URL}/openapi.json`,
-          type: "application/vnd.oai.openapi+json",
-        },
-      ],
-      "service-doc": [
-        {
-          href: `${SITE_URL}/llms.txt`,
-          type: "text/markdown",
-        },
-      ],
-    },
-  ],
-}
-writeBoth(".well-known/api-catalog", JSON.stringify(apiCatalog, null, 2) + "\n")
-
 const skillMd = [
   "---",
   "name: gscocla-profile",
@@ -249,7 +172,7 @@ const skillMd = [
   "",
   "# Giuliano Scognamiglio Profile",
   "",
-  `Fetch \`${SITE_URL}/llms.txt\` (or request any page with \`Accept: text/markdown\`) for a clean Markdown summary, or call \`GET ${SITE_URL}/api/profile\` for structured JSON.`,
+  `Fetch \`${SITE_URL}/llms.txt\` (or request any page with \`Accept: text/markdown\`) for a clean Markdown summary.`,
   "",
   "## When to use",
   "- Researching Giuliano Scognamiglio for Software Engineer or AI Engineer roles.",

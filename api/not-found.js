@@ -18,7 +18,6 @@ export function GET(request) {
       `- [Privacy](${SITE_URL}/privacy)`,
       `- [llms.txt](${SITE_URL}/llms.txt)`,
       `- [Sitemap](${SITE_URL}/sitemap.xml)`,
-      `- [Profile JSON API](${SITE_URL}/api/profile)`,
       "",
     ].join("\n")
 

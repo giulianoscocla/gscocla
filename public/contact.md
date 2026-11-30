@@ -12,7 +12,7 @@ I am always glad to talk about AI and agent engineering roles, production voice 
 
 You can follow my work on X at https://x.com/giuliano_scocla, read public code and tools on GitHub at https://github.com/giulianoscocla, or view my career timeline on LinkedIn at https://linkedin.com/in/giuliano-scocla.
 
-Automated agents and tools can read the full structured profile at https://gscocla.vercel.app/llms.txt or query the read-only JSON endpoint at https://gscocla.vercel.app/api/profile.
+Automated agents and tools can read the full structured profile in Markdown at https://gscocla.vercel.app/llms.txt or request any page with Accept: text/markdown.
 
 ## Links
 - [Home](https://gscocla.vercel.app/)

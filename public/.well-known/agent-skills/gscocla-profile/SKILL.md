@@ -5,7 +5,7 @@ description: Read Giuliano Scognamiglio's verified engineering profile, selected
 
 # Giuliano Scognamiglio Profile
 
-Fetch `https://gscocla.vercel.app/llms.txt` (or request any page with `Accept: text/markdown`) for a clean Markdown summary, or call `GET https://gscocla.vercel.app/api/profile` for structured JSON.
+Fetch `https://gscocla.vercel.app/llms.txt` (or request any page with `Accept: text/markdown`) for a clean Markdown summary.
 
 ## When to use
 - Researching Giuliano Scognamiglio for Software Engineer or AI Engineer roles.

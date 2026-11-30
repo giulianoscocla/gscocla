@@ -3,6 +3,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs"
 import { dirname, resolve } from "node:path"
 import { fileURLToPath, pathToFileURL } from "node:url"
 import {
+  BOOKING_URL,
   formatLlmsFullTxt,
   formatLlmsTxt,
   formatPageMarkdown,
@@ -126,6 +127,23 @@ writeBoth("llms-full.txt", formatLlmsFullTxt())
 for (const slug of ["about", "contact", "privacy"]) {
   writeBoth(`${slug}.md`, formatPageMarkdown(slug))
 }
+
+const profileJson = {
+  name: profile.name,
+  role: profile.role,
+  location: `${profile.city}, ${profile.location}`,
+  intro: profile.intro,
+  url: SITE_URL,
+  llmsTxt: `${SITE_URL}/llms.txt`,
+  contact: {
+    email: profile.email,
+    calendar30Min: BOOKING_URL,
+    links: profile.links,
+  },
+  work: profile.work,
+  experience: profile.experience,
+}
+writeBoth("profile.json", JSON.stringify(profileJson, null, 2) + "\n")
 
 const robotsTxt = [
   "User-Agent: OAI-SearchBot",

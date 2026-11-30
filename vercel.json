@@ -4,22 +4,46 @@
     {
       "src": "^/$",
       "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "dest": "/api/md?page=index"
+      "dest": "/llms.txt",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      }
     },
     {
       "src": "^/about/?$",
       "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "dest": "/api/md?page=about"
+      "dest": "/about.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      }
     },
     {
       "src": "^/contact/?$",
       "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "dest": "/api/md?page=contact"
+      "dest": "/contact.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      }
     },
     {
       "src": "^/privacy/?$",
       "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
-      "dest": "/api/md?page=privacy"
+      "dest": "/privacy.md",
+      "headers": {
+        "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept"
+      }
+    },
+    {
+      "src": "^/api/profile/?$",
+      "dest": "/profile.json",
+      "headers": {
+        "Content-Type": "application/json; charset=utf-8",
+        "Cache-Control": "public, max-age=300"
+      }
     },
     {
       "src": "^/(|about/?|contact/?|privacy/?)$",
@@ -30,9 +54,10 @@
       "continue": true
     },
     {
-      "src": "^/llms(-full)?\\.txt$",
+      "src": "^/(llms(-full)?\\.txt|(about|contact|privacy)\\.md)$",
       "headers": {
         "Content-Type": "text/markdown; charset=utf-8",
+        "Vary": "Accept",
         "Cache-Control": "public, max-age=0, must-revalidate"
       },
       "continue": true

@@ -1,6 +1,6 @@
-import { SITE_URL } from "../src/content/profile"
+const SITE_URL = "https://gscocla.vercel.app"
 
-export function GET(request: Request): Response {
+export function GET(request) {
   const url = new URL(request.url)
   const requestedPath = url.searchParams.get("path") ?? url.pathname
   const accept = request.headers.get("accept") ?? ""
